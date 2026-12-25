@@ -32,6 +32,7 @@ It enables response teams to:
 5. **Collaborate with AI grounded in live state** via an Express-proxied **Gemini Command Copilot** (`POST /api/copilot`) that drafts tactical routing plans and English/Kiswahili community advisories directly from active zone telemetry.
 
 #### This Google Maps Platform can be accessed and tried using this AI Studio Link: https://skymap-response.ai.studio/
+<img width="699" height="481" alt="image" src="https://github.com/user-attachments/assets/b6c735c6-1223-4475-bad3-2e7bc9a9b0d3" />
 ---
 
 ## System Architecture & 6-Stage Data Pipeline
@@ -77,6 +78,7 @@ Stage 6: AI Command Copilot
 | **Analytics & AI** | `HydrologyCharts.tsx`, `CommandCopilot.tsx`, `AboutPage.tsx`, `CsvUploadModal.tsx` | SVG QPF and elevation scatter charts, live-context AI chat drawer, alert classification reference, and CSV geocode importer. |
 | **Domain & Services** | `googleMapsServices.ts`, `simulationEngine.ts`, `riskEngine.ts`, `boundary.ts`, `storage.ts` | Google Maps Platform SDK/REST clients, Gaussian convective storm simulation, terrain multipliers, convex hull boundary calculation, and 30-day TTL caching. |
 
+<img width="706" height="439" alt="image" src="https://github.com/user-attachments/assets/c0a9579b-7309-41e0-be87-ad6a6d2e0075" />
 ---
 
 ## Hydrological Algorithms & Triage Classification
